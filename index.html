@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Habits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="main.js"></script>
+    <script src="day.js"></script>
+    <script src="rank.js"></script>
+    <h1>Hero Habits 🏃📚🧘🚬</h1>
+
+    <div id="heroInf">
+        <h2>Герой:</h2>
+        <div id="hpNow">HP: 100/100</div>
+        <div id="lvlNow">LVL: 1</div>
+        <div id="xpNow">XP: 0/50 </div>
+        <div id="tCoinsNow">Tcoins: 0</div>
+    </div>
+
+    <div id="habits-conten">
+        <button id="b1" onclick="Saradka()">Зарядка🏃</button>
+        <button id="b2" onclick="Book()">Чтение📚</button>
+        <button id="b3" onclick="Meditac()">Медитация🧘‍♂️</button>
+        <button id="b4" onclick="Kyrenie()">Курение🚬</button>
+    </div>
+
+    <div id="newDay" class="cDay">
+        <button onclick="Days()">Новый день✨</button>
+    </div>
+
+    <div class="day">
+        <p1 id="dd">Day: 1</p1>
+    </div>
+
+    <img src="https://thumbs.dreamstime.com/b/none-23888811.jpg" width="250" height="200" class="ocle">
+    
+<div class="overlay" id="overlay">
+    <div id="buttonsRanks" class="bR">
+        <button>Падающая звезда✨
+        <br>
+        <br>    
+        +100 к XP
+        <br>
+        <br>
+        </button>
+        <button onclick="cherva()">Жертва🩸
+        <br>
+        <br>
+        +1000 к XP, но -90 к HP
+        <br>
+        <br>
+        </button>
+        <button onclick="lecenie()">Крепкое тело➕
+        <br>
+        <br>
+        +10 к HP навсегда
+        <br>
+        <br>
+        </button>
+   </div>
+</div>
+
+
+
+
+</body>
+
+
+</html>
